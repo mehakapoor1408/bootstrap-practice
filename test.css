@@ -1,0 +1,14 @@
+:root {
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bg-border-100: 5px solid #3e6994;
+}
+.navbar {
+  background-color: var(--bs-blue);
+  border-bottom: var(--bg-border-100);
+}
+btn {
+  background-color: var(--bs-indigo);
+  color: white;
+  border: var(--bg-border-100);
+}
